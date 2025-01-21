@@ -12,7 +12,7 @@ Examples:
 ```assembly
 .include "consts.s"                # include constants with function names
 li a0, '!'                         # load function argument
-li a5, SYS_FN_PRINT_CHAR           # set function ID
+li a5, SYSFN_PRINT_CHAR           # set function ID
 ecall                              # call the function
 bnez a5, handle_error              # handle error
 ```
@@ -21,7 +21,7 @@ bnez a5, handle_error              # handle error
 .include "consts.s"                # include constants with function names
 .include "consts.s"                # include macros
 li a0, '!'                         # load function argument
-syscall SYS_FN_PRINT_CHAR          # call the function with macro
+syscall SYSFN_PRINT_CHAR          # call the function with macro
 bnez a5, handle_error              # handle error
 ```
 
