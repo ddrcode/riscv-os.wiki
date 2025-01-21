@@ -27,15 +27,15 @@ bnez a5, handle_error              # handle error
 
 ## List of system functions
 
-| ID | Name | Description | Status | Ticket |
-|----|------|-------------|-------------|--------|
-| 1 | `sleep` | Sleep for n milliseconds | ✖ | |
-| 2 | `idle` | wait until next event or irq | ✖ | |
-| 10 | `get_secs_from_epoch` | Returns number of seconds from 1970/01/01 | ✅ | [#8](../issues/8) |
-| 11 | `get_date` | Returns current date | ✅ | [#8](../issues/8) |
-| 12 | `set_date` | Sets current date | ✖ |   |
-| 13 | `get_time` | Returns current time | ✅ |   |
-| 14 | `set_time` | Sets current time | ✖ | [#8](../issues/8) |
-| 20 | `get_char` | Get's character from the standard input | ✅ |   |
-| 21 | `print_char` | Sends character to a standard output | ✅ |   |
-| 22 | `print_str` | Sends a string to a standard output | ✅ |   |
+| ID | Name | Const | Description | Status | Ticket |
+|----|------|-------|-------------|--------|--------|
+| 1 | `sleep` | SYSFN_SLEEP | Sleep for n milliseconds | ✖ | |
+| 2 | `idle` | SYSFN_IDLE | wait until next event or irq | ✖ | |
+| 10 | `get_secs_from_epoch` | SYSFN_GET_SECS_FROM_EPOCH | Returns number of seconds from 1970/01/01 | ✅ | [#8](../issues/8) |
+| 11 | `get_date` | SYSFN_GET_DATE | Returns current date | ✅ | [#8](../issues/8) |
+| 12 | `set_date` | SYSFN_SET_DATE | Sets current date | ✖ |   |
+| 13 | `get_time` | SYSFN_GET_TIME | Returns current time | ✅ |   |
+| 14 | `set_time` | SYSFN_SET_TIME | Sets current time | ✖ | [#8](../issues/8) |
+| 20 | `get_char` | SYSFN_GET_CHAR | Get's character from the standard input | ✅ |   |
+| 21 | `print_char` | SYSFN_PRINT_CHAR | Sends character to a standard output | ✅ |   |
+| 22 | `print_str` | SYSFN_PRINT_STR | Sends a string to a standard output | ✅ |   |
