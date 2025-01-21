@@ -1,5 +1,3 @@
-# System functions
-
 
 | ID | Name | Description | Status | Ticket |
 |----|------|-------------|-------------|--------|
