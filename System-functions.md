@@ -19,7 +19,7 @@ bnez a5, handle_error              # handle error
 
 ```asm
 .include "consts.s"                # include constants with function names
-.include "consts.s"                # include macros
+.include "macros.s"                # include macros
 li a0, '!'                         # load function argument
 syscall SYSFN_PRINT_CHAR          # call the function with macro
 bnez a5, handle_error              # handle error
