@@ -1,18 +1,19 @@
-## How to call
+## How to call a system function
 
-Put function ID in `a5` registry. Registers `a0` to `a4` are for function arguments. 
-Then you can invoke the function either with `ecall` operation or (recommended)
-with the `syscall` macro. 
+By convention (ABI), the function ID must be in the highest a-register (`a5`).
+Registers `a0` to `a4` are for function arguments. 
+Then you can invoke the function either with `ecall` operation or 
+with the `syscall` macro (recommended). 
 
 The result is returned in `a0` registry (sometimes there is an extra information in `a1`).
-Error code are returned in `a5`.
+Error code is returned in `a5`.
 
 Examples:
 
 ```assembly
 .include "consts.s"                # include constants with function names
 li a0, '!'                         # load function argument
-li a5, SYSFN_PRINT_CHAR           # set function ID
+li a5, SYSFN_PRINT_CHAR            # set function ID
 ecall                              # call the function
 bnez a5, handle_error              # handle error
 ```
@@ -21,7 +22,7 @@ bnez a5, handle_error              # handle error
 .include "consts.s"                # include constants with function names
 .include "macros.s"                # include macros
 li a0, '!'                         # load function argument
-syscall SYSFN_PRINT_CHAR          # call the function with macro
+syscall SYSFN_PRINT_CHAR           # call the function with macro
 bnez a5, handle_error              # handle error
 ```
 
