@@ -37,14 +37,14 @@ u32 config(u32 base_addr, u32 mask, u32 config);
 
 The config flags can be specific per device, but by convention bit 0 should indicate
 whether the device is enabled (1) or disabled (0). The above allows common interface for
-handling any device config. I.e. [[system function|System functions]] #7 (`SYSFN_GET_DEV_CFG`) returns a configuration
+handling any device config. I.e. [[system function|System functions]] #6 (`SYSFN_GET_DEV_CFG`) returns a configuration
 of any device passed to it as a parameter, i.e.
 
 ```assembly
 li a0, DEV_UART_0              # const representing device ID in device manager
 call device_get                # function returns device's structure address
 lw a0, (a0)                    # load first word from the structure (base_addr)
-li a5, SYSFN_GET_DEV_CFG       # system function #5
+li a5, SYSFN_GET_DEV_CFG       # system function #6
 ecall                          # execute system function and fetch the config
 ```
 
